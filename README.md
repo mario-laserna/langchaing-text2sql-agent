@@ -33,7 +33,7 @@ langchain-text2sql-agent/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_REPO
+git clone https://github.com/mario-laserna/langchaing-text2sql-agent
 cd langchain-text2sql-agent
 ```
 
